@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+
+@theme {
+  --color-black-1100: #131317;
+  --color-black-1200: #454752;
+  --color-yellow-1100: #FFB401;
+  --color-white-1100: #FEFFFE;
+  --color-cream-1100: #FFF3D5;
+  --color-yellow-1200: #FFD97F;
+  --color-grey-1200: #64687C;
+  --color-grey-1300: #C5C4CA;
+  --font-inter-display: var(--font-inter-display);
+  --font-roboto-serif: var(--font-roboto-serif);
+  --font-instrument-serif: var(--font-instrument-serif);
+  --breakpoint-xs: 375px;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1366px;
+  --breakpoint-3xl: 1440px;
+}
+
+.bg1 {
+  background: linear-gradient(180deg, rgba(255, 243, 213, 0.00) 0%, #FFF3D5 28.85%, #FFD97F 100%);
+}
+
+.bg2 {
+  background: linear-gradient(90deg, #FFB401 0%, #FFD97F 51%, #FEFFFE 100%);
+}
